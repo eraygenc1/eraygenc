@@ -16,12 +16,12 @@ const { name, specialty, summary, email } = Astro.props;
   >
     {specialty}
   </p>
-  <p class="mb-16 text-base font-normal text-neutral md:text-lg">
+  <p style="white-space: pre-line;" class="mb-16 text-base font-normal text-neutral md:text-lg">
     {summary}
   </p>
 
   <a
     class="inline-block rounded-full bg-primary px-8 py-5 text-sm leading-5 font-medium text-[#fff]"
-    href={`mailto:${email}`}>Get in Touch</a
+    href={`mailto:${email}`}>İletişime geçin</a
   >
 </section>
